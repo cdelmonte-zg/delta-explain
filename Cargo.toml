@@ -38,7 +38,7 @@ debug-ir = ["dep:tracing", "dep:tracing-subscriber"]
 
 [dev-dependencies]
 assert_cmd = "2"
-jsonschema = { version = "0.63.1", default-features = false }
+jsonschema = { version = "0.64.1", default-features = false }
 predicates = "3"
 rstest = "0.29"
 serde_json = "1"
